@@ -7,7 +7,7 @@ I'm a Computer Science graduate specializing in Cyber Security from Guru Nanak I
 - 🛡️ **Security Focus:** SOC L1 workflows, threat detection, phishing analysis, incident response, and AI agent security.
 - 💻 **IT & Engineering Focus:** Workflow automation, REST API integration, Python scripting, and troubleshooting.
 - 📍 **Open to:** Cybersecurity (SOC Analyst / InfoSec) & IT roles (Hyderabad, Bengaluru, or Remote).
-- 📫 **Connect with me:** [LinkedIn](YOUR_LINKEDIN_URL)
+- 📫 **Connect with me:** [LinkedIn]([YOUR_LINKEDIN_URL](https://www.linkedin.com/in/kandadi-charandeep-reddy/))
 
 ---
 
